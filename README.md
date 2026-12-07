@@ -37,19 +37,5 @@ Hlavní model pak trénuje na všech 5000 bytech a predikuje 1020 testovacích b
 
 ## Soubory ve složce
 
-- `appartments_train.csv`, `appartments_test.csv` – zadaná data.
 - `model.py` – kompletní řešení (feature engineering + CV + finální model + zápis `submission.csv`).
 - `submission.csv` – odevzdávaný výsledek.
-- `requirements.txt` – potřebné Python balíčky.
-- `.venv/` – připravené virtuální prostředí.
-
-## Jak řešení spustit
-
-```bash
-cd "…/DU4"
-.venv/bin/python model.py
-```
-
-Skript nejprve vypíše CV MAPE a poté znovu vytvoří `submission.csv`.
-Pozn.: LightGBM je citlivý na přetížený stroj; při velkém vytížení CPU pomůže
-omezit vlákna, např. `OMP_NUM_THREADS=2` a v `model.py` nastavit `n_jobs=2`.
