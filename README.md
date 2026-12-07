@@ -1,5 +1,19 @@
 # DU4 – predikce ceny pražských bytů
 
+## Dashboard
+
+Živý dashboard: https://kubat9.github.io/byty/
+
+Lokálně (statický web, není potřeba instalovat Python knihovny ani spouštět model):
+
+```bash
+git clone https://github.com/kubat9/byty.git
+cd byty
+python3 -m http.server 8000
+```
+
+Poté otevřít `http://localhost:8000`.
+
 ## Výsledek
 
 - Odevzdávaný soubor: **`submission.csv`** (sloupce `id`, `price`; 1020 řádků, cena v Kč).
